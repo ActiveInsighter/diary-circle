@@ -1,0 +1,13 @@
+app:
+  auth:
+    dev-login-enabled: true
+  wx:
+    content-security-enabled: false
+
+mybatis-plus:
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+
+logging:
+  level:
+    com.diarycircle: debug

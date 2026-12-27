@@ -1,0 +1,13 @@
+app:
+  auth:
+    dev-login-enabled: false
+  wx:
+    content-security-enabled: true
+
+knife4j:
+  enable: false
+  production: true
+
+logging:
+  level:
+    com.diarycircle: info
